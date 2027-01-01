@@ -39,3 +39,5 @@ To run a log yourself: `python3 space.py`, `quakes.py` or `flights.py` (no packa
 - Earthquakes: [EMSC](https://www.seismicportal.eu), the European-Mediterranean Seismological Centre.
 - Aircraft: [adsb.lol](https://adsb.lol), under the [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/); so are the
   counts in `data/flights/`. The code is under the MIT licence.
+
+Built by Rami Kronbi, engineer in Beirut — [ramikronbi.com](https://ramikronbi.com)
