@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" role="img" aria-label="Earthquakes in the eastern Mediterranean">
+<style>text{font:12px system-ui,sans-serif}.title{font-size:15px;font-weight:600}.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.limit{stroke-width:1.5;stroke-dasharray:6 4}.page{fill:#ffffff}.ink{fill:#191919}.soft{fill:#666666}.grid{stroke:#e4e4e4}.limit{stroke:#666666}.ring{stroke:#ffffff}.l0{stroke:#257de0}.f0{fill:#257de0}.l1{stroke:#f47230}.f1{fill:#f47230}.l2{stroke:#00b894}.f2{fill:#00b894}.l3{stroke:#f2a600}.f3{fill:#f2a600}.l4{stroke:#ee7fac}.f4{fill:#ee7fac}.l5{stroke:#008a17}.f5{fill:#008a17}.l6{stroke:#6a4ce2}.f6{fill:#6a4ce2}.l7{stroke:#ec4647}.f7{fill:#ec4647}@media(prefers-color-scheme:dark){.page{fill:#191919}.ink{fill:#efefef}.soft{fill:#9c9c9c}.grid{stroke:#383838}.limit{stroke:#9c9c9c}.ring{stroke:#191919}.l0{stroke:#338ced}.f0{fill:#338ced}.l1{stroke:#e76624}.f1{fill:#e76624}.l2{stroke:#00a888}.f2{fill:#00a888}.l3{stroke:#d28e05}.f3{fill:#d28e05}.l4{stroke:#e24d8b}.f4{fill:#e24d8b}.l5{stroke:#0aac23}.f5{fill:#0aac23}.l6{stroke:#9887ef}.f6{fill:#9887ef}.l7{stroke:#eb6263}.f7{fill:#eb6263}}</style>
+<rect class="page" width="760" height="320" rx="8"/>
+<text class="ink title" x="16" y="26">Earthquakes in the eastern Mediterranean</text>
+<text class="soft" x="740" y="26" text-anchor="end">magnitude</text>
+<line class="grid" x1="52" x2="740" y1="286.0" y2="286.0"/><text class="soft" x="44" y="290.0" text-anchor="end">0.5</text>
+<line class="grid" x1="52" x2="740" y1="243.6" y2="243.6"/><text class="soft" x="44" y="247.6" text-anchor="end">1</text>
+<line class="grid" x1="52" x2="740" y1="201.2" y2="201.2"/><text class="soft" x="44" y="205.2" text-anchor="end">1.5</text>
+<line class="grid" x1="52" x2="740" y1="158.8" y2="158.8"/><text class="soft" x="44" y="162.8" text-anchor="end">2</text>
+<line class="grid" x1="52" x2="740" y1="116.4" y2="116.4"/><text class="soft" x="44" y="120.4" text-anchor="end">2.5</text>
+<line class="grid" x1="52" x2="740" y1="74.0" y2="74.0"/><text class="soft" x="44" y="78.0" text-anchor="end">3</text>
+<text class="soft" x="52.0" y="308" text-anchor="middle">00:00</text>
+<text class="soft" x="224.0" y="308" text-anchor="middle">06:00</text>
+<text class="soft" x="396.0" y="308" text-anchor="middle">12:00</text>
+<text class="soft" x="568.0" y="308" text-anchor="middle">18:00</text>
+<text class="soft" x="740.0" y="308" text-anchor="middle">24:00</text>
+<circle class="f0 ring" stroke-width="1.5" cx="53.0" cy="209.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="56.3" cy="192.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="58.2" cy="74.0" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="64.4" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="74.9" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="82.6" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="87.8" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="91.7" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="96.4" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="96.9" cy="175.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="100.3" cy="269.0" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="108.9" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="115.1" cy="158.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="124.6" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="130.8" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="136.1" cy="252.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="139.9" cy="192.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="160.9" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="163.8" cy="167.3" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="168.6" cy="209.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="169.1" cy="116.4" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="178.1" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="182.9" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="183.4" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="191.0" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="196.8" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="203.9" cy="218.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="219.2" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="222.6" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="245.0" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="249.8" cy="209.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="262.2" cy="209.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="281.8" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="295.7" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="320.5" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="322.9" cy="175.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="323.4" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="342.0" cy="209.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="346.8" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="373.1" cy="192.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="392.2" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="400.3" cy="150.3" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="403.6" cy="150.3" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="405.1" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="418.0" cy="107.9" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="418.9" cy="175.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="429.4" cy="184.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="452.9" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="470.1" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="488.7" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="499.7" cy="252.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="504.9" cy="260.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="518.8" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="542.7" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="564.2" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="590.0" cy="141.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="604.3" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="627.7" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="635.8" cy="192.7" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="638.2" cy="201.2" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="642.5" cy="175.8" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="649.7" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="655.9" cy="269.0" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="656.4" cy="252.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="660.2" cy="91.0" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="680.8" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="696.5" cy="235.1" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="700.8" cy="99.4" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="708.0" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="712.8" cy="226.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="730.4" cy="167.3" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="734.7" cy="243.6" r="5"/>
+<circle class="f0 ring" stroke-width="1.5" cx="737.6" cy="235.1" r="5"/>
+</svg>
